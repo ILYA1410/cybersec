@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="348" viewBox="0 0 520 348">
+  <defs>
+    <path id="cell" d="M0-36 31-18v36L0 36l-31-18v-36z"/>
+  </defs>
+  <g fill="none" stroke="#8adfd4" stroke-width="1.15" stroke-linejoin="round">
+    <use href="#cell" x="103" y="118" opacity=".16"/>
+    <use href="#cell" x="165" y="118" opacity=".34"/>
+    <use href="#cell" x="227" y="118" fill="#69daba" fill-opacity=".12" opacity=".49"/>
+    <use href="#cell" x="196" y="172" opacity=".33"/>
+    <use href="#cell" x="258" y="172" opacity=".43"/>
+    <use href="#cell" x="320" y="172" fill="#69daba" fill-opacity=".12" opacity=".47"/>
+    <use href="#cell" x="382" y="172" opacity=".30"/>
+    <use href="#cell" x="289" y="226" opacity=".24"/>
+    <use href="#cell" x="351" y="226" opacity=".22"/>
+    <use href="#cell" x="413" y="226" opacity=".13"/>
+    <use href="#cell" x="382" y="280" opacity=".10"/>
+    <use href="#cell" x="351" y="64" opacity=".20"/>
+    <use href="#cell" x="413" y="64" opacity=".25"/>
+    <use href="#cell" x="444" y="118" opacity=".14"/>
+    <use href="#cell" x="72" y="226" opacity=".19"/>
+    <use href="#cell" x="103" y="280" opacity=".12"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#182930">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="CyberSec (CyberSecurity) offers hands-on cybersecurity training for employees.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>CyberSec (CyberSecurity)</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script src="missions.js" defer></script>
+  <script src="missions.en.js" defer></script>
+  <script src="language.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside id="sidebar" class="sidebar" aria-label="Navigation">
+      <button id="brand" class="brand" type="button" data-page="home" aria-label="CyberSec (CyberSecurity), Overview">
+        <img src="assets/icon.svg" alt="" width="39" height="39">
+        <strong>Cyber<span>Sec</span></strong>
+      </button>
+      <span id="nav-label" class="nav-label">Menu</span>
+      <nav id="nav" class="nav"></nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span id="offline-label">Offline mode</span></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="mobile-identity"><img src="assets/icon.svg" width="28" height="28" alt=""><strong>Cyber<span>Sec</span></strong></div>
+        <div class="breadcrumb"><span class="terminal-symbol" aria-hidden="true">&gt;_</span><span id="location"></span></div>
+        <div class="top-controls">
+          <button class="language-switch" type="button" role="switch" aria-label="Russian language / Русский язык"
+            aria-checked="false" data-action="language"><span class="lang-en" lang="en">EN</span><span class="language-track" aria-hidden="true"></span><span class="lang-ru" lang="ru">RU</span></button>
+          <div id="top-score" class="top-score"></div>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="announce" class="sr-only" aria-live="polite"></div>
+  <noscript>Enable JavaScript to play.</noscript>
+</body>
+</html>

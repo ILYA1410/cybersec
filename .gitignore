@@ -1,0 +1,5 @@
+.signing/
+.verify/
+dist/
+xcuserdata/
+*.xcuserstate
