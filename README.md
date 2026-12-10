@@ -1,6 +1,6 @@
 # CyberSec
 
-**[Play CyberSec in your browser → cybersec.foxrend.com](https://cybersec.foxrend.com/)**
+**[Play CyberSec in your browser](https://cybersec.foxrend.com/)**
 
 [Читать на русском](README.ru.md)
 
